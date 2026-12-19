@@ -112,11 +112,11 @@
  {
   "code": "IT255",
   "group": "WOOD",
-  "name": "Golden Oak Wood Vinyl Wrap",
-  "desc": "",
+  "name": "Light Beech Wood Vinyl Wrap",
+  "desc": "Light beech wood vinyl wrap delivering a clean, natural wood finish, suitable for contemporary interiors, furniture, and wall applications.",
   "img": true,
   "akind": "Application",
-  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/golden-oak-wood-vinyl-wrap",
+  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/light-beech-wood-vinyl-wrap",
   "size": "1.23m x 50 m"
  },
  {
@@ -152,7 +152,7 @@
  {
   "code": "CNW641",
   "group": "PREMIUM WOOD",
-  "name": "Honey Oak Wood premium Interior Film",
+  "name": "Honey Oak Wood Premium Interior Film",
   "desc": "Honey oak wood interior film with warm natural tones. Suitable for inviting residential and commercial interiors.",
   "img": true,
   "akind": "Application",
@@ -172,11 +172,11 @@
  {
   "code": "IT337",
   "group": "WOOD",
-  "name": "Natural Beech Wood Vinyl Wrap",
-  "desc": "Natural beech wood vinyl wrap with soft grain pattern, ideal for residential and office interiors.",
+  "name": "Minimal Beech Wood Vinyl Wrap",
+  "desc": "Minimal beech wood vinyl wrap with a clean, light wood grain and smooth natural finish, ideal for residential and office interiors.",
   "img": true,
   "akind": "Application",
-  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/natural-beech-wood-vinyl-wrap",
+  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/minimal-beech-wood-vinyl-wrap",
   "size": "1.23m x 50 m"
  },
  {
@@ -302,11 +302,11 @@
  {
   "code": "IT424",
   "group": "WOOD",
-  "name": "Pale Oak Wood Vinyl Wrap",
-  "desc": "Pale oak wood vinyl wrap with gentle grain texture, perfect for Scandinavian and minimalist interior designs.",
+  "name": "Soft Grain Oak Wood Vinyl Wrap",
+  "desc": "Soft grain oak wood vinyl wrap with a refined oak look and smooth, natural grain, perfect for Scandinavian and minimalist interiors.",
   "img": true,
   "akind": "Application",
-  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/pale-oak-wood-vinyl-wrap",
+  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/soft-grain-oak-wood-vinyl-wrap",
   "size": "1.23m x 50 m"
  },
  {
@@ -342,11 +342,11 @@
  {
   "code": "IT310",
   "group": "WOOD",
-  "name": "Soft Beige Wood Vinyl Wrap",
-  "desc": "Soft beige wood vinyl wrap creating a light, calm wood finish for modern interiors and furniture upgrades.",
+  "name": "Neutral Timber Wood Vinyl Wrap",
+  "desc": "Neutral timber wood vinyl wrap with a refined wood grain and soft neutral tones. Durable and low-maintenance for furniture, wall panels, and cabinets.",
   "img": true,
   "akind": "Application",
-  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/soft-beige-wood-vinyl-wrap",
+  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/neutral-timber-wood-vinyl-wrap",
   "size": "1.23m x 50 m"
  },
  {
@@ -392,11 +392,11 @@
  {
   "code": "IT124",
   "group": "WOOD",
-  "name": "Light Beech Wood Vinyl Wrap",
-  "desc": "Light beech wood vinyl wrap ideal for bright interiors, furniture upgrades, and wall cladding.",
+  "name": "Soft Nordic Beech Wood Vinyl Wrap",
+  "desc": "Soft Nordic beech wood vinyl wrap with a refined, light-toned texture and smooth beech grain for a calm, airy look in bright interiors and furniture.",
   "img": true,
   "akind": "Application",
-  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/light-beech-wood-vinyl-wrap",
+  "url": "https://interiorfilm.com/uae/en/category/wood/wood-standard/soft-nordic-beech-wood-vinyl-wrap",
   "size": "1.23m x 50 m"
  },
  {
@@ -562,11 +562,11 @@
  {
   "code": "EB825",
   "group": "EMBO SOLID",
-  "name": "Matte Black Embo Solid Vinyl Wrap",
-  "desc": "Pearl white embo solid interior film with a refined textured finish. Ideal for modern walls, cabinetry, and retail interiors.",
+  "name": "Matte Black Embossed Solid Vinyl Wrap",
+  "desc": "Matte black embossed solid vinyl wrap with subtle texture, ideal for modern interiors, furniture wrapping, and commercial spaces.",
   "img": true,
   "akind": "Application",
-  "url": "https://interiorfilm.com/uae/en/category/solid/embo-solid/matte-black-embo-solid-vinyl-wrap",
+  "url": "https://interiorfilm.com/uae/en/category/solid/embo-solid/matte-black-embossed-solid-vinyl-wrap",
   "size": "1.23m x 50 m"
  },
  {
@@ -583,7 +583,7 @@
   "code": "EB822",
   "group": "EMBO SOLID",
   "name": "Medium Grey Embo Solid Interior Film",
-  "desc": "Blue grey embo solid vinyl film offering a calm, modern textured finish. Perfect for hospitality and office interiors.",
+  "desc": "Medium grey embo solid interior film with a soft embossed surface. Ideal for feature walls and architectural interiors.",
   "img": true,
   "akind": "Application",
   "url": "https://interiorfilm.com/uae/en/category/solid/embo-solid/medium-grey-embo-solid-interior-film",
@@ -593,7 +593,7 @@
   "code": "EB824",
   "group": "EMBO SOLID",
   "name": "Deep Blue Embo Solid Interior Wrap",
-  "desc": "Premium matte black embossed solid vinyl wrap with subtle texture, ideal for modern interiors, furniture wrapping, and commercial spaces.",
+  "desc": "Deep blue embo solid interior wrap with an elegant embossed texture. Designed for statement walls and premium interiors.",
   "img": true,
   "akind": "Application",
   "url": "https://interiorfilm.com/uae/en/category/solid/embo-solid/deep-blue-embo-solid-interior-wrap",
@@ -603,7 +603,7 @@
   "code": "EB820",
   "group": "EMBO SOLID",
   "name": "Pearl White Embo Solid Interior Film",
-  "desc": "Light grey embo solid vinyl wrap with a subtle embossed texture. Suitable for offices, panels, and contemporary furniture.",
+  "desc": "Pearl white embo solid interior film with a refined textured finish. Ideal for modern walls, cabinetry, and retail interiors.",
   "img": true,
   "akind": "",
   "url": "https://interiorfilm.com/uae/en/category/solid/embo-solid/pearl-white-embo-solid-interior-film",
@@ -613,7 +613,7 @@
   "code": "EB821",
   "group": "EMBO SOLID",
   "name": "Light Grey Embo Solid Vinyl Wrap",
-  "desc": "Medium grey embo solid interior film with a soft embossed surface. Ideal for feature walls and architectural interiors.",
+  "desc": "Light grey embo solid vinyl wrap with a subtle embossed texture. Suitable for offices, panels, and contemporary furniture.",
   "img": true,
   "akind": "Application",
   "url": "https://interiorfilm.com/uae/en/category/solid/embo-solid/light-grey-embo-solid-vinyl-wrap",
@@ -2051,11 +2051,10 @@
   "group": "DECO FILM",
   "name": "",
   "desc": "",
-  "img": false,
+  "img": true,
   "akind": "",
   "url": null,
-  "size": "1m x 50 m",
-  "hidden": true
+  "size": "1m x 50 m"
  },
  {
   "code": "IT522",
